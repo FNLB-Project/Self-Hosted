@@ -11,7 +11,7 @@ COPY src ./src
 
 RUN mkdir -p .fnlb && chown -R 65532:65532 /app
 
-FROM docker.io/oven/bun:distroless@sha256:3a210956422ad81cf7532e1fc1f2eb9275d6ef4c2337a9d25d530f798e80726a
+FROM docker.io/oven/bun:distroless@sha256:68cb4fac8a13b70a8f4921ef471fef7978959debf5b7381210665a873b354df2
 WORKDIR /app
 
 COPY --from=builder --chown=65532:65532 /app /app
